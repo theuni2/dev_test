@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/government-schemes/[id]/page": "app/government-schemes/[id]/page.js",
+  "/government-schemes/page": "app/government-schemes/page.js",
+  "/house/page": "app/house/page.js",
+  "/loan-info/page": "app/loan-info/page.js",
+  "/page": "app/page.js"
+}
